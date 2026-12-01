@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adana'yı Tanıyalım</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+}
+html { scroll-behavior: smooth; }
+
+.navbar { background-color: #212529; }
+.navbar-brand { color: white !important; font-size: 22px; }
+.nav-link { color: white !important; }
+.nav-link:hover { color: #6fd3f1 !important; }
+
+.anasayfa {
+    background-color: #24ccff;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 530px;
+}
+.anasayfa h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+.anasayfa p { font-size: 20px; margin-top: 15px; }
+
+.bolum { padding: 65px 20px; }
+.bolum-baslik {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+.kart {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+    height: 100%;
+    transition: 0.3s;
+}
+.kart:hover { transform: translateY(-5px); }
+.kart img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.hakkimda { background: white; }
+.hakkimda p { font-size: 17px; line-height: 1.8; }
+.iletisim { background: #e9ecef; }
+.footer {
+    background: #212529;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media(max-width:768px) {
+    .anasayfa h1 { font-size: 36px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENÜ -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#anasayfa">Adana'yı Tanıyalım</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#anasayfa">Ana Sayfa</a></li>
+<li class="nav-item"><a class="nav-link" href="#hakkimda">Hakkında</a></li>
+<li class="nav-item"><a class="nav-link" href="#yemekler">Yemekler</a></li>
+<li class="nav-item"><a class="nav-link" href="#gezilecek">Gezilecek Yerler</a></li>
+<li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- ANA SAYFA -->
+<section class="anasayfa" id="anasayfa">
+<div class="container">
+<h1>Adana'yı Keşfedelim!</h1>
+<p>Tarihi, doğal güzellikleri ve eşsiz yemekleriyle güzel şehrimiz Adana.</p>
+<br>
+<a href="#gezilecek" class="btn btn-light btn-lg">Gezilecek Yerler</a>
+<a href="#yemekler" class="btn btn-outline-light btn-lg">Yemekleri Keşfet</a>
+</div>
+</section>
+
+<!-- HAKKINDA -->
+<section class="bolum hakkimda" id="hakkimda">
+<div class="container">
+<h2 class="bolum-baslik">Adana Hakkında</h2>
+<div class="row align-items-center">
+<div class="col-md-6">
+<img src="https://www.gulum.net/images/haberler/2026/02/adana-nin-neyi-meshur-9518.png" class="img-fluid rounded" alt="Adana">
+</div>
+<div class="col-md-6">
+<p>Adana, Akdeniz Bölgesi'nde bulunan ve tarihi çok eskilere dayanan güzel bir şehrimizdir. Seyhan Nehri ve verimli Çukurova topraklarıyla tanınır.</p>
+<p>Adana denilince akla ilk olarak Adana kebabı, şalgam suyu ve sıcak yaz günlerinde yenilen bici bici gelir.</p>
+<p>Şehir tarihi köprüleri, camileri, müzeleri ve doğal güzellikleriyle birçok turistin ilgisini çekmektedir.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- YEMEKLER -->
+<section class="bolum" id="yemekler">
+<div class="container">
+<h2 class="bolum-baslik">Adana'nın Meşhur Yemekleri</h2>
+<p class="text-center mb-5">Adana mutfağı lezzetli ve birbirinden farklı yemekleriyle oldukça ünlüdür.</p>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800" alt="Adana kebabı">
+<div class="p-3">
+<h4>Adana Kebabı</h4>
+<p>Adana'nın en meşhur yemeklerinden biridir. Kıyılmış et ve baharatlarla hazırlanır. Şişte pişirilerek servis edilir.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800" alt="Şırdan">
+<div class="p-3">
+<h4>Şırdan</h4>
+<p>Adana'ya özgü sokak lezzetlerinden biridir. Pirinç ve çeşitli baharatlarla hazırlanır.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800" alt="Tatlı">
+<div class="p-3">
+<h4>Bici Bici</h4>
+<p>Özellikle yaz aylarında tercih edilen serinletici bir tatlıdır. Buz, şerbet ve gül suyuyla hazırlanır.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=800" alt="Şalgam">
+<div class="p-3">
+<h4>Şalgam Suyu</h4>
+<p>Siyah havuç ve şalgam kullanılarak hazırlanan, kebabın yanında içilen meşhur bir içecektir.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800" alt="İçli köfte">
+<div class="p-3">
+<h4>İçli Köfte</h4>
+<p>Bulgurdan hazırlanan dış kısmının içine kıymalı ve baharatlı harç konularak yapılır.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800" alt="Yemek">
+<div class="p-3">
+<h4>Analı Kızlı</h4>
+<p>Bulgur köfteleri, nohut ve et kullanılarak hazırlanan geleneksel bir Adana yemeğidir.</p>
+</div></div></div>
+
+</div>
+</div>
+</section>
+
+<!-- GEZİLECEK YERLER -->
+<section class="bolum bg-white" id="gezilecek">
+<div class="container">
+<h2 class="bolum-baslik">Adana'da Gezilecek Yerler</h2>
+<p class="text-center mb-5">Adana tarihi yapıları ve doğal güzellikleriyle görülmeye değer birçok yere sahiptir.</p>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800" alt="Taşköprü">
+<div class="p-3">
+<h4>Taşköprü</h4>
+<p>Seyhan Nehri üzerinde bulunan Taşköprü, Roma döneminden kalma tarihi bir yapıdır. Adana'nın önemli simgelerindendir.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?w=800" alt="Sabancı Camii">
+<div class="p-3">
+<h4>Sabancı Merkez Camii</h4>
+<p>Adana'nın dikkat çekici yapılarından biridir. Büyük kubbesi ve altı minaresiyle tanınır.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800" alt="Varda Köprüsü">
+<div class="p-3">
+<h4>Varda Köprüsü</h4>
+<p>Karaisalı ilçesinde bulunan tarihi demir yolu köprüsüdür. Güzel manzarasıyla turistlerin ilgisini çeker.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800" alt="Büyük Saat">
+<div class="p-3">
+<h4>Büyük Saat Kulesi</h4>
+<p>Adana'nın merkezinde bulunan tarihi saat kulesi, şehrin önemli yapılarından biridir.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Seyhan Baraj Gölü">
+<div class="p-3">
+<h4>Seyhan Baraj Gölü</h4>
+<p>Doğal manzarası ve çevresindeki dinlenme alanlarıyla insanların vakit geçirmeyi sevdiği yerlerden biridir.</p>
+</div></div></div>
+
+<div class="col-md-4">
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Kapıkaya Kanyonu">
+<div class="p-3">
+<h4>Kapıkaya Kanyonu</h4>
+<p>Doğa yürüyüşü yapmak ve güzel manzaralar görmek isteyenler için tercih edilen doğal bir güzelliktir.</p>
+</div></div></div>
+
+</div>
+</div>
+</section>
+
+<!-- İLETİŞİM -->
+<section class="bolum iletisim" id="iletisim">
+<div class="container">
+<h2 class="bolum-baslik">İletişim</h2>
+
+<div class="row justify-content-center">
+<div class="col-md-7">
+<p class="text-center">Web sitemiz hakkındaki düşüncelerinizi bizimle paylaşabilirsiniz.</p>
+
+<form>
+<div class="mb-3">
+<label class="form-label">Adınız Soyadınız</label>
+<input type="text" class="form-control" placeholder="Adınızı yazınız">
+</div>
+
+<div class="mb-3">
+<label class="form-label">E-posta</label>
+<input type="email" class="form-control" placeholder="E-posta adresiniz">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Mesajınız</label>
+<textarea class="form-control" rows="4" placeholder="Mesajınızı yazınız"></textarea>
+</div>
+
+<button type="button" class="btn btn-primary">Gönder</button>
+</form>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- ALT KISIM -->
+<footer class="footer">
+<p>© 2026 Adana'yı Tanıyalım</p>
+<p>Bu web sitesi öğrenci projesi olarak hazırlanmıştır.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
